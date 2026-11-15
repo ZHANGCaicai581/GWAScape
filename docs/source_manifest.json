@@ -1,0 +1,132 @@
+[
+  {
+    "source": "src/gwas2spatial/__init__.py",
+    "destination": "src/gwas2spatial/__init__.py",
+    "source_sha256": "a7f5d438f7f5bd35ebb7aefa05bef29351a9d95c5dd0e681071b54df90d65054"
+  },
+  {
+    "source": "src/gwas2spatial/morse_smale.py",
+    "destination": "src/gwas2spatial/morse_smale.py",
+    "source_sha256": "e8ec449889666fc2f973e98c9006f93d3abdd4bbc7d741bcf6a79b552f71ae6f"
+  },
+  {
+    "source": "src/gwas2spatial/utils.py",
+    "destination": "src/gwas2spatial/utils.py",
+    "source_sha256": "8d66b30216316a19de933431243caf0c0322e143d3a549adcce3185431d0b190"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/__init__.py",
+    "destination": "src/gwas2spatial_v2/__init__.py",
+    "source_sha256": "50b27d9fff1daa75ad2271b6a8d3cca10aaddc86961d0fb8a7a5e482be187f5a"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/config.py",
+    "destination": "src/gwas2spatial_v2/config.py",
+    "source_sha256": "91d049b410b4381c4c593a5b23dec4a9cec16ef1b292d9a1c45e82136f66c2cf"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/io_utils.py",
+    "destination": "src/gwas2spatial_v2/io_utils.py",
+    "source_sha256": "a35a51a55e51712d5902cbd1ee1837a000a70277c5e673ee2206067918a187c2"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/graph_builder.py",
+    "destination": "src/gwas2spatial_v2/graph_builder.py",
+    "source_sha256": "cca67cb6b4f8ad980d783291b9314f00fb27d91241f8c2b2d392ef403cf44638"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/trait_prior.py",
+    "destination": "src/gwas2spatial_v2/trait_prior.py",
+    "source_sha256": "c2609c0d2d2f95790e9cf3b1305e4e50c450d08dfed6a136fdc5b6a8f7906244"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/field.py",
+    "destination": "src/gwas2spatial_v2/field.py",
+    "source_sha256": "67cdd59666b001b64c2715c9fce093006aabf34d7cec4a7e2f305191dd2f9054"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/topology.py",
+    "destination": "src/gwas2spatial_v2/topology.py",
+    "source_sha256": "701ce60df0b3015a1279785217551101f098b1e4f0c2410d8313b4ae8d72beac"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/regions.py",
+    "destination": "src/gwas2spatial_v2/regions.py",
+    "source_sha256": "2c0291c1697a2c1abb15c49113d4b12462bc4bdba5ee5417f7488289725cc7ab"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/cross_trait.py",
+    "destination": "src/gwas2spatial_v2/cross_trait.py",
+    "source_sha256": "930ea3e60ebef61ef6305cacb095b9fc8a10dd24712c49d368edadb0d5303627"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/gene_attribution.py",
+    "destination": "src/gwas2spatial_v2/gene_attribution.py",
+    "source_sha256": "63e6a2559941e92618087a1739fd17aaec7c5dd1cdbea215456318659db4b094"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/gene_stats.py",
+    "destination": "src/gwas2spatial_v2/gene_stats.py",
+    "source_sha256": "c89d2fd28f3f8e0a40c52f304adf35d7d0cb1294acea9c9f120aea94c45af7ea"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/logging_utils.py",
+    "destination": "src/gwas2spatial_v2/logging_utils.py",
+    "source_sha256": "1cf3d178d3f9462d09d38b96c0eac611cd30f1d034ce2ee97b37434fb491e6e4"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/pipeline.py",
+    "destination": "src/gwas2spatial_v2/pipeline.py",
+    "source_sha256": "03967900a168fc6da6a9c6b16f61cf821dbe5d51b853535b23bc5aef7d8b21fb"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/streaming_permutation.py",
+    "destination": "src/gwas2spatial_v2/streaming_permutation.py",
+    "source_sha256": "11a34546369cc6e4802aaa4e903bb06ecac1919681c124500bc6481788b9ef19"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/visualization.py",
+    "destination": "src/gwas2spatial_v2/visualization.py",
+    "source_sha256": "3d9f74403e7303222616d15972f932fd476e04d9c974f924d232783364820e73"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/src/gwas2spatial_v2/simulation/calibration.py",
+    "destination": "src/gwas2spatial_v2/simulation/calibration.py",
+    "source_sha256": "d9496d779946dd9879816603f0ad4552c4975a2d7b67a506552065feee4efdad"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/tests/test_statistical_updates.py",
+    "destination": "tests/test_statistical_updates.py",
+    "source_sha256": "e46e6cd6157c4ed7b22cae46854ab6b2780312549f6b50588ea27325c2b39de4"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/tests/test_streaming_permutation.py",
+    "destination": "tests/test_streaming_permutation.py",
+    "source_sha256": "468863e86fa0a877f8765b9c81fed6dfd485ceaefb57ac3dfe24696fc6f82360"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/tests/test_gene_stats_chunked.py",
+    "destination": "tests/test_gene_stats_chunked.py",
+    "source_sha256": "4084b2d97d9b3439d45c72cc19ece4475e7353225f90b2297e48c26a333c609b"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/tests/test_raw_expression_loader.py",
+    "destination": "tests/test_raw_expression_loader.py",
+    "source_sha256": "09c4df70f3fa8518fa15972a506cfaf20bbbb2deab6c63a4bcc9b6656fe05ae9"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/tests/test_morse_smale_self_loops.py",
+    "destination": "tests/test_morse_smale_self_loops.py",
+    "source_sha256": "cecf87c91b798d44abed990beddcbf2a14e116f6a2d5f98efb7580064e4c6024"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/tests/test_cross_scale_calibration.py",
+    "destination": "tests/test_cross_scale_calibration.py",
+    "source_sha256": "0560a231e659ba84b15174b3aabe2e6f5da55ab1affca06bc9948ca39dd0d0de"
+  },
+  {
+    "source": "advanced_spatial_trait_pipeline_v3/pipeline.template.yaml",
+    "destination": "examples/pipeline.template.yaml",
+    "source_sha256": "7226bfecaebc903e677f0e8bbc687486f9d6cf96ffc2d1160119c2bdf09e1607"
+  }
+]

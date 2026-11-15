@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite GWAScape and record the software version or Git commit used. Manuscript metadata are unpublished; no DOI is claimed."
+type: software
+title: "GWAScape: mapping trait-associated expression across spatial scales"
+version: 0.1.0.dev0
+license: MIT
+repository-code: "https://github.com/ZHANGCaicai581/GWAScape"
+authors:
+  - family-names: Zhang
+    given-names: Caicai
+  - family-names: Wang
+    given-names: Frank Qingyun
+  - family-names: Dang
+    given-names: Xiao
+  - family-names: Cao
+    given-names: Chen
+keywords:
+  - GWAS
+  - spatial transcriptomics
+  - multiscale analysis
+  - statistical genetics
+abstract: >-
+  GWAScape maps gene-level association evidence onto spatial expression data
+  using tissue graphs, multiscale diffusion and matched control gene sets.
+  This development release contains the analysis core and a synthetic tutorial.

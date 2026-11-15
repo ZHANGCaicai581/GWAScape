@@ -1,0 +1,124 @@
+pipeline:
+  sample_name: example_sample
+  output_dir: ./results
+  overwrite: false
+  dry_run: false
+  random_seed: 0
+
+inputs:
+  adata: /absolute/path/to/input.h5ad
+  spatial_key: spatial
+  expression_layer: null
+  image_features:
+    enabled: false
+    obsm_key: image_features
+    csv_path: null
+    barcode_column: barcode
+    feature_prefix: img_
+
+traits:
+  - name: IQ
+    enabled: true
+    magma_csv: /absolute/path/to/IQ.magma.genes.out.clean.csv
+    gene_col: SYMBOL
+    score_col: ZSTAT
+    p_col: P
+    unsigned_weight_mode: neg_log10_p
+    top_n: 1000
+    min_overlap: 10
+
+  - name: ADHD
+    enabled: true
+    magma_csv: /absolute/path/to/ADHD.magma.genes.out.clean.csv
+    gene_col: symbol
+    score_col: zstat
+    p_col: P
+    unsigned_weight_mode: neg_log10_p
+    top_n: 1000
+    min_overlap: 10
+
+graph:
+  spatial_k: 8
+  expression_k: 12
+  image_k: 12
+  expression_hvg: 2000
+  expression_pca_dim: 20
+  exclude_trait_genes_from_expression: true
+  min_expression_genes_after_exclusion: 500
+  spatial_length_scale: null
+  expression_length_scale: null
+  image_length_scale: null
+  add_self_loops: true
+  weights:
+    spatial: 0.45
+    expression: 0.45
+    image: 0.0
+
+null_model:
+  n_samples: 10000
+  n_bins: 10
+  seed: 0
+  min_controls_per_set: 10
+  feature_match_k: 100
+  match_trait_correlation: true
+  match_on:
+    - log_mean_expr
+    - det_rate
+    - variance
+    - moran_i
+    - moran_i_fused
+    - laplacian_energy_fused
+  extra_var_columns: []
+
+field:
+  scales: [0, 1, 2, 4, 8, 16]
+  positive_clip: false
+  use_signed_scores: false
+  use_unsigned_scores: true
+  winsor_q_low: 0.01
+  winsor_q_high: 0.99
+  fdr: 0.05
+  control_mode: contrast
+  zscore_genes: true
+  test_directions: both
+  loo_null_standardization: true
+  score_adjustment_covariates: []
+
+topology:
+  enabled: true
+  signal_for_topology: z_value
+  lam: 0.05
+  tie_seed: 0
+  prominence_quantile: 0.9
+  prominence_absolute: null
+  spacing_hops: 5
+  core_q: 0.1
+
+regions:
+  annotation_columns:
+    - annotation
+    - celltype
+  min_region_size: 10
+  save_spot_memberships: false
+  basin_inference_mode: exploratory
+  cross_scale_region_correction: true
+
+cross_trait:
+  enabled: true
+  method: svd
+  n_components: 4
+  region_types:
+    - annotation
+  matrix_value: mean_z
+  annotation_scale_policy: cross_scale
+  predefined_scale: null
+  row_standardize: true
+  min_regions: 5
+
+attribution:
+  enabled: true
+  top_regions_per_trait: 5
+  top_genes_per_region: 25
+  region_types:
+    - basin
+    - annotation

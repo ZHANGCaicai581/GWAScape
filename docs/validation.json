@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-16",
+  "version": "0.1.0.dev0",
+  "platform": "macOS arm64",
+  "python": "3.12.2",
+  "tests_passed": 32,
+  "clean_environment_install": true,
+  "pip_check": true,
+  "wheel_demo_outside_source": true,
+  "demo_observations": 144,
+  "demo_annotation_regions": 2,
+  "demo_pngs": 9,
+  "hosted_ci_verified": false,
+  "github_published": false
+}

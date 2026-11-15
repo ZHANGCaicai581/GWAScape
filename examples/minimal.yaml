@@ -1,0 +1,55 @@
+# Paths are relative to THIS YAML file. Edit paths and labels before use.
+pipeline:
+  sample_name: my_section
+  output_dir: ./results
+  random_seed: 42
+  overwrite: false
+
+inputs:
+  adata: ../data/my_section.h5ad
+  spatial_key: spatial
+  expression_layer: null       # null -> X; "counts" -> layers["counts"]; "raw" -> adata.raw
+  normalize_expression: true   # false for already log-normalized, unscaled values
+
+traits:
+  - name: MY_TRAIT
+    magma_csv: ../data/my_trait.csv
+    gene_col: SYMBOL
+    score_col: ZSTAT
+    p_col: P
+    unsigned_weight_mode: neg_log10_p
+    top_n: 1000               # rank BEFORE intersecting the measured gene panel
+    min_overlap: 10           # study-dependent; not a universal QC threshold
+
+graph:
+  weights: {spatial: 0.5, expression: 0.5, image: 0.0}
+  exclude_trait_genes_from_expression: true
+
+null_model:
+  n_samples: 10000
+  seed: 42
+  feature_match_k: 100
+  match_trait_correlation: true
+
+field:
+  scales: [0, 1, 2, 4, 8, 16]
+  use_unsigned_scores: true
+  use_signed_scores: false
+  positive_clip: false
+  loo_null_standardization: true
+  test_directions: both
+  fdr: 0.05
+
+regions:
+  annotation_columns: [annotation] # Must exist in adata.obs; use [] to omit regions
+  min_region_size: 10
+  cross_scale_region_correction: true
+  basin_inference_mode: exploratory
+
+topology:
+  enabled: false
+cross_trait:
+  enabled: false
+attribution:
+  enabled: true
+  region_types: [annotation]

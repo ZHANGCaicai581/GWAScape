@@ -1,0 +1,15 @@
+name: Feature or methods request
+description: Propose an improvement with a concrete scientific use case
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Scientific or software use case
+      description: What cannot currently be achieved, and what should change?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and validation
+      description: Relevant data type, expected behavior, comparison or validation design.

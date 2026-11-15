@@ -1,0 +1,6 @@
+include LICENSE CITATION.cff CHANGELOG.md CONTRIBUTING.md
+recursive-include docs *.md *.json *.txt
+include examples/minimal.yaml examples/pipeline.template.yaml examples/make_toy_data.py
+recursive-include tests *.py
+recursive-include scripts *.py
+prune examples/generated
