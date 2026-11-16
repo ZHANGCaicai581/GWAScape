@@ -4,3 +4,4 @@ include examples/minimal.yaml examples/pipeline.template.yaml examples/make_toy_
 recursive-include tests *.py
 recursive-include scripts *.py
 prune examples/generated
+recursive-include docs/assets *.png

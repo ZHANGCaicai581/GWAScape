@@ -21,17 +21,11 @@ GWAScape integrates gene-level association evidence, such as MAGMA results, with
 - **Regional summaries:** scale-adjusted summaries for prespecified annotations; exploratory topological regions.
 - **Interpretable outputs:** score contributions, graph diagnostics, CSV tables, plots and run metadata.
 
-```mermaid
-flowchart LR
-    A[Gene-level GWAS evidence] --> C[Weighted expression score]
-    B[Spatial expression and coordinates] --> C
-    B --> D[Tissue graph]
-    C --> E[Diffusion across scales]
-    D --> E
-    F[Matched control gene sets] --> E
-    E --> G[Scale-adjusted spatial maps]
-    E --> H[Prespecified region summaries]
-```
+## Workflow
+
+![GWAScape workflow: genetic and spatial inputs, weighted fields, graph propagation, matched-null inference, spatial outputs and validation](docs/assets/GWAScape_method_overview.png)
+
+*Overview of the GWAScape analysis. The default implementation uses unsigned gene-level association weights and controls matched on expression and spatial properties; see the [methods](docs/method.md) for details.*
 
 ## Quick start
 
