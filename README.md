@@ -12,7 +12,7 @@
 
 GWAScape integrates gene-level association evidence, such as MAGMA results, with spatial transcriptomics to map genetically implicated expression programs within tissue. It combines tissue graphs, diffusion across spatial scales and matched control gene sets to summarize enrichment at individual locations and in prespecified anatomical compartments.
 
-**Development release.** The software includes a working analysis pipeline, synthetic tutorial and regression tests. Statistical calibration depends on the analysis setting; a recent regional global-null benchmark identified excess discoveries. Read the [known limitations](docs/limitations.md) before interpreting significance. This repository is the analysis core, not yet a complete reproduction archive for the manuscript.
+**Private development repository for author review.** The software includes a working analysis pipeline, synthetic tutorial and regression tests. Statistical calibration depends on the analysis setting; a recent regional global-null benchmark identified excess discoveries. Read the [known limitations](docs/limitations.md) before interpreting significance. This repository is the analysis core, not yet a complete reproduction archive for the manuscript.
 
 ## What GWAScape provides
 
@@ -35,9 +35,10 @@ flowchart LR
 
 ## Quick start
 
-Use a separate environment with **Python 3.10 or newer**. Python 3.12 is the locally tested version for this development candidate. From a clone or downloaded copy of this repository:
+Use a separate environment with **Python 3.10 or newer**. Python 3.12 is the locally tested version for this development candidate. Clone this repository using an account with access, then install:
 
 ```bash
+git clone https://github.com/ZHANGCaicai581/GWAScape.git
 cd GWAScape
 python -m venv .venv
 source .venv/bin/activate
@@ -117,7 +118,7 @@ python -m pip install -e ".[dev]"
 python -m pytest -q
 ```
 
-Use [GitHub Issues](https://github.com/ZHANGCaicai581/GWAScape/issues) for reproducible bug reports and feature requests once the repository is published. Include your package version, configuration and a small synthetic example. Do not upload patient data or restricted GWAS files. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Use [GitHub Issues](https://github.com/ZHANGCaicai581/GWAScape/issues) for reproducible bug reports and feature requests. Include your package version, configuration and a small synthetic example. Do not upload patient data or restricted GWAS files. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 

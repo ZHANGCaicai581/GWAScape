@@ -10,6 +10,5 @@
   "demo_observations": 144,
   "demo_annotation_regions": 2,
   "demo_pngs": 9,
-  "hosted_ci_verified": false,
-  "github_published": false
+  "validation_scope": "Local checks; hosted checks are recorded in GitHub Actions."
 }

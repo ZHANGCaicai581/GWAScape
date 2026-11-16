@@ -21,4 +21,4 @@ The wheel demo imported from the environment's `site-packages`, not the checkout
 
 Nonfatal warnings included an upstream AnnData/Pandas deprecation and Scanpy's deprecated `use_highly_variable` PCA argument. Intentional invalid-ID tests also produced expected AnnData duplicate-name warnings. These did not prevent completion.
 
-The GitHub Actions workflow is prepared for Python 3.10 and 3.12 on Linux. **Hosted CI has not yet been run for this candidate.** Windows and other Python versions have not been tested locally. No claim of reproducing all manuscript results or resolving the regional calibration issue follows from these software checks; see [limitations](limitations.md).
+The GitHub Actions workflow is prepared for Python 3.10 and 3.12 on Linux. See [GitHub Actions](https://github.com/ZHANGCaicai581/GWAScape/actions) for hosted execution results; the table above records local validation. Windows and other Python versions have not been tested locally. No claim of reproducing all manuscript results or resolving the regional calibration issue follows from these software checks; see [limitations](limitations.md).
