@@ -91,9 +91,8 @@ Read the [output reference](docs/outputs.md) for exact column meanings. MAGMA ev
 |---|---|
 | [Installation and tutorial](docs/quickstart.md) | [Statistical method](docs/method.md) |
 | [Inputs and configuration](docs/usage.md) | [Output tables](docs/outputs.md) |
-| [Troubleshooting and memory](docs/faq.md) | [Known limitations and benchmark interpretation](docs/limitations.md) |
-| [Contributing](CONTRIBUTING.md) | [Provenance and manuscript reproduction scope](docs/provenance.md) |
-| [Local validation](docs/validation.md) | [Release preparation](docs/release.md) |
+| [Troubleshooting and memory](docs/faq.md) | [Release preparation](docs/release.md) |
+| [Contributing](CONTRIBUTING.md) | |
 
 The public interface is `gwascape`. The internal `gwas2spatial_v2` and `gwas2spatial` namespaces remain available for compatibility with the research code.
 
